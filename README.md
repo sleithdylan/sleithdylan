@@ -34,6 +34,7 @@ An experienced software engineer with a passion for developing stunning and robu
 ![](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=.net&logoColor=white)
 ![](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![](https://img.shields.io/badge/Microsoft_Azure-008AD7?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![](https://img.shields.io/badge/Python-3673A5?style=for-the-badge&logo=Python&logoColor=white)
 ![](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=Jenkins&logoColor=white)
 ![](https://img.shields.io/badge/Github-181717?style=for-the-badge&logo=GitHub&logoColor=white)
 ![](https://img.shields.io/badge/Bitbucket-0747a6?style=for-the-badge&logo=bitbucket&logoColor=white)
