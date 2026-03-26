@@ -55,9 +55,9 @@ An experienced software engineer with a passion for developing stunning and robu
 
 |    Go-to Stacks |                                                                                                           |    Go-to Tools |                                                                                                                    |
 | :-------------: | --------------------------------------------------------------------------------------------------------- | :------------: | ------------------------------------------------------------------------------------------------------------------ |
-|    Frontend     | <img src="https://skillicons.dev/icons?i=ts,next,react,tailwind,html,css,vercel&perline=8" height="34" /> |     Tools      | <img src="https://skillicons.dev/icons?i=vscode,github,webpack,figma,postman,jest,docker&perline=8" height="34" /> |
-|     Backend     | <img src="https://skillicons.dev/icons?i=ts,nodejs,supabase&perline=8" height="34" />                     |                |                                                                                                                    |
-|     Mobile      | <img src="https://skillicons.dev/icons?i=ts,react" height="34" />                                         |                |                                                                                                                    |
+|    Frontend     | <img src="https://skills.syvixor.com/api/icons?perline=8&radius=0&i=typescript,nextjs,reactjs,tailwindcss,html,css3,vercel" height="34" /> |     Tools      | <img src="https://skills.syvixor.com/api/icons?perline=8&radius=0&i=cursor,claudeai,github,aisdk,postman,jest,docker,figma" height="34" /> |
+|     Backend     | <img src="https://skills.syvixor.com/api/icons?perline=8&radius=0&i=typescript,nodejs,supabase" height="34" />                     |                |                                                                                                                    |
+|     Mobile      | <img src="https://skills.syvixor.com/api/icons?perline=8&radius=0&i=typescript,reactnative,expo" height="34" />                                         |                |                                                                                                                    |
 
 <!--
 **sleithdylan/sleithdylan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
